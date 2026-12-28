@@ -1,0 +1,57 @@
+{
+  "id": "hekseville-pleajeune-dark",
+  "label": "Hekseville: Pleajeune",
+  "mode": "dark",
+  "seeds": {
+    "background": "#191423",
+    "foreground": "#f0e3ec",
+    "primary": "#ea7eae",
+    "primaryForeground": "#1d0f17",
+    "codeForeground": "#7fd6d8",
+    "sidebar": "#130f1c",
+    "card": "#231c31",
+    "homeGlow": "#e0629b38",
+    "border": "#ea7eae2e",
+    "cardBorder": "#ea7eae38",
+    "link": "#8bc5f0",
+    "success": "#7ec99b",
+    "warning": "#efb454",
+    "error": "#ef6f7c",
+    "sidebarStrong": "#0f0b17",
+    "cardStrong": "#2a223b",
+    "borderStrong": "#ea7eae52",
+    "cardBorderStrong": "#ea7eae66"
+  },
+  "syntax": {
+    "comment": "#9b8fa8",
+    "punctuation": "#a8a298",
+    "property": "#d7c6ab",
+    "deleted": "#e56b6f",
+    "inserted": "#7cc493",
+    "tag": "#77cbd2",
+    "constant": "#e59960",
+    "number": "#e59960",
+    "string": "#8dc79b",
+    "attrName": "#d9aa6c",
+    "builtin": "#d9aa6c",
+    "operator": "#d49ce8",
+    "variable": "#d7c6ab",
+    "attrValue": "#92c7a4",
+    "keyword": "#f07da8",
+    "function": "#eeb862",
+    "className": "#77cbd2",
+    "regex": "#e58d7a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hekseville-pleajeune-dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hekseville-pleajeune-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.5
+    }
+  }
+}

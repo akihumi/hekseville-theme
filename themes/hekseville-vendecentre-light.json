@@ -1,0 +1,57 @@
+{
+  "id": "hekseville-vendecentre-light",
+  "label": "Hekseville: Vendecentre",
+  "mode": "light",
+  "seeds": {
+    "background": "#ecf1f6",
+    "foreground": "#1e2630",
+    "primary": "#175c8a",
+    "primaryForeground": "#f7fbff",
+    "codeForeground": "#166368",
+    "sidebar": "#e0e8f0",
+    "card": "#f6f9fc",
+    "homeGlow": "#4a92c42e",
+    "border": "#344c662b",
+    "cardBorder": "#344c6636",
+    "link": "#165a87",
+    "success": "#236948",
+    "warning": "#8a520a",
+    "error": "#b03642",
+    "sidebarStrong": "#d4dfe9",
+    "cardStrong": "#fbfdff",
+    "borderStrong": "#344c664d",
+    "cardBorderStrong": "#344c665e"
+  },
+  "syntax": {
+    "comment": "#586575",
+    "punctuation": "#665c52",
+    "property": "#3e3845",
+    "deleted": "#b53841",
+    "inserted": "#286948",
+    "tag": "#1c626e",
+    "constant": "#a65122",
+    "number": "#a65122",
+    "string": "#2f6d4c",
+    "attrName": "#87581e",
+    "builtin": "#87581e",
+    "operator": "#6d4885",
+    "variable": "#3e3845",
+    "attrValue": "#2f6d4c",
+    "keyword": "#9c3550",
+    "function": "#855215",
+    "className": "#1c626e",
+    "regex": "#a34739"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hekseville-vendecentre-light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hekseville-vendecentre-light-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.45
+    }
+  }
+}

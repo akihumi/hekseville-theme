@@ -1,0 +1,57 @@
+{
+  "id": "hekseville-endestria-dark",
+  "label": "Hekseville: Endestria",
+  "mode": "dark",
+  "seeds": {
+    "background": "#15191e",
+    "foreground": "#e6e4dc",
+    "primary": "#e28f52",
+    "primaryForeground": "#19110a",
+    "codeForeground": "#76d1be",
+    "sidebar": "#101418",
+    "card": "#1d232a",
+    "homeGlow": "#d97a3838",
+    "border": "#e28f522e",
+    "cardBorder": "#e28f5238",
+    "link": "#7bc6db",
+    "success": "#7dc492",
+    "warning": "#eab150",
+    "error": "#e66e6b",
+    "sidebarStrong": "#0c0f13",
+    "cardStrong": "#242b34",
+    "borderStrong": "#e28f5252",
+    "cardBorderStrong": "#e28f5266"
+  },
+  "syntax": {
+    "comment": "#8a959e",
+    "punctuation": "#a8a298",
+    "property": "#d7c6ab",
+    "deleted": "#e56b6f",
+    "inserted": "#7cc493",
+    "tag": "#77cbd2",
+    "constant": "#e59960",
+    "number": "#e59960",
+    "string": "#8dc79b",
+    "attrName": "#d9aa6c",
+    "builtin": "#d9aa6c",
+    "operator": "#c59fd9",
+    "variable": "#d7c6ab",
+    "attrValue": "#92c7a4",
+    "keyword": "#e48364",
+    "function": "#e3ae5c",
+    "className": "#77cbd2",
+    "regex": "#e58d7a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hekseville-endestria-dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hekseville-endestria-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.5
+    }
+  }
+}

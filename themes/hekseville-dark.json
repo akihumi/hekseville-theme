@@ -1,0 +1,57 @@
+{
+  "id": "hekseville-dark",
+  "label": "Hekseville",
+  "mode": "dark",
+  "seeds": {
+    "background": "#161822",
+    "foreground": "#ece3d2",
+    "primary": "#e0a94c",
+    "primaryForeground": "#161410",
+    "codeForeground": "#74d4d4",
+    "sidebar": "#11131b",
+    "card": "#1e2130",
+    "homeGlow": "#d98a3c38",
+    "border": "#e0a94c2e",
+    "cardBorder": "#e0a94c38",
+    "link": "#7bc8d9",
+    "success": "#7cc493",
+    "warning": "#ebb252",
+    "error": "#e56b6f",
+    "sidebarStrong": "#0d0f16",
+    "cardStrong": "#24283a",
+    "borderStrong": "#e0a94c52",
+    "cardBorderStrong": "#e0a94c66"
+  },
+  "syntax": {
+    "comment": "#8c92a6",
+    "punctuation": "#a8a298",
+    "property": "#d7c6ab",
+    "deleted": "#e56b6f",
+    "inserted": "#7cc493",
+    "tag": "#77cbd2",
+    "constant": "#e59960",
+    "number": "#e59960",
+    "string": "#8dc79b",
+    "attrName": "#d9aa6c",
+    "builtin": "#d9aa6c",
+    "operator": "#c59fd9",
+    "variable": "#d7c6ab",
+    "attrValue": "#92c7a4",
+    "keyword": "#e2787d",
+    "function": "#e6b45a",
+    "className": "#77cbd2",
+    "regex": "#e58d7a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hekseville-cycle-dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hekseville-cycle-dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.5
+    }
+  }
+}

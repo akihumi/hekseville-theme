@@ -1,0 +1,57 @@
+{
+  "id": "hekseville-auldnoir-light",
+  "label": "Hekseville: Auldnoir",
+  "mode": "light",
+  "seeds": {
+    "background": "#f4ece0",
+    "foreground": "#282328",
+    "primary": "#945812",
+    "primaryForeground": "#fffaf0",
+    "codeForeground": "#1c626e",
+    "sidebar": "#ebe0ce",
+    "card": "#fbf6ee",
+    "homeGlow": "#d4944233",
+    "border": "#5e49322b",
+    "cardBorder": "#5e493236",
+    "link": "#1c5d75",
+    "success": "#286948",
+    "warning": "#8f550d",
+    "error": "#b53841",
+    "sidebarStrong": "#e3d6c0",
+    "cardStrong": "#fffdf8",
+    "borderStrong": "#5e49324d",
+    "cardBorderStrong": "#5e49325e"
+  },
+  "syntax": {
+    "comment": "#6e6457",
+    "punctuation": "#665c52",
+    "property": "#3e3845",
+    "deleted": "#b53841",
+    "inserted": "#286948",
+    "tag": "#1c626e",
+    "constant": "#a65122",
+    "number": "#a65122",
+    "string": "#2f6d4c",
+    "attrName": "#87581e",
+    "builtin": "#87581e",
+    "operator": "#6d4885",
+    "variable": "#3e3845",
+    "attrValue": "#2f6d4c",
+    "keyword": "#a83842",
+    "function": "#8f5614",
+    "className": "#1c626e",
+    "regex": "#a34739"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hekseville-auldnoir-light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hekseville-auldnoir-light-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.45
+    }
+  }
+}

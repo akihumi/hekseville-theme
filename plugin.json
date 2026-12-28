@@ -1,0 +1,13 @@
+{
+  "name": "hekseville-theme",
+  "displayName": "Hekseville Theme",
+  "description": "Gravity Daze (Gravity Rush) inspired Hekseville cityscape UI theme in paired Dark and Light modes, featuring periodic 4-district cycling bande dessinée wallpapers (Auldnoir, Pleajeune, Endestria, Vendecentre) plus pinned district presets.",
+  "version": "2.0.0",
+  "author": {
+    "name": "akihumi",
+    "url": "https://github.com/akihumi"
+  },
+  "homepage": "https://github.com/akihumi/hekseville-theme",
+  "repository": "https://github.com/akihumi/hekseville-theme",
+  "logo": "assets/logo.svg"
+}
